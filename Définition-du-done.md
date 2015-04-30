@@ -52,6 +52,19 @@ User story #10: en tant qu'admin, je peux modifier un admin/mod
 - Être capable de modifier les champs modifiables d'un admin/mod
 - Envoyer un message d'erreur en cas de saisie erronée et annuler la modification
 
+User story #11: en tant qu'admin/mod, je peux rechercher un ou plusieurs admin/mod/clients
+- Pouvoir rechercher selon les critères suivants:
+Nom
+Prénom
+Email
+Login
+Type (admin, client ou mod)
+- 0 résultat renvoyé en cas de mauvaise saisie
+- Afficher le résultat de la recherche (nom, prénom, email, login, type)
+- Pouvoir accéder au détail d'un admin/mod/client
+
+
+
 
 
 
