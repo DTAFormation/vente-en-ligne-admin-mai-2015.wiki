@@ -60,7 +60,11 @@ Type (admin, client ou mod)
 - Afficher le résultat de la recherche (nom, prénom, email, login, type)
 - Pouvoir accéder au détail d'un admin/mod/client
 
+User story #12: en tant qu'admin/mod, je peux supprimer un client
+- Vérifier que le client n'est plus présent en BDD
 
+User story #13: en tant qu'admin, je peux supprimer un admin/mod/client
+- Vérifier que l'admin/mod/client n'est plus présent en BDD
 
 
 
