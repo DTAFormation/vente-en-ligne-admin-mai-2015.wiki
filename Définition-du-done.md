@@ -17,11 +17,11 @@ User story #3: en tant qu'admin, je peux ajouter un admin/mod
 - Être capable d'ajouter un admin/mod avec tous ses champs
 - Envoyer un message d'erreur en cas de saisie erronée et annuler l'ajout
 
-User story #4: en tant qu'admin/mod, je peux afficher le détail d'un produit
-- Être capable d'afficher tous les champs d'un produit selon son ID
-
-User story #5: en tant qu'admin/mod, je peux afficher le détail d'un admin/mod/client
+User story #4: en tant qu'admin/mod, je peux afficher le détail d'un admin/mod/client
 - Être capable d'afficher tous les champs d'un admin/mod/client selon son ID
+
+User story #5: en tant qu'admin/mod, je peux afficher le détail d'un produit
+- Être capable d'afficher tous les champs d'un produit selon son ID
 
 User story #6: en tant qu'admin/mod, je peux rechercher un ou plusieurs produits
 - Pouvoir rechercher selon les critères suivants:
