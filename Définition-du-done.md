@@ -34,8 +34,6 @@ User story #8: en tant qu'admin/mod, je peux modifier un produit
 - Être capable de modifier les champs modifiables d'un produit
 - Envoyer un message d'erreur en cas de saisie erronée et annuler la modification
 
-User story #9: en tant qu'admin/mod, je peux afficher le détail d'un produit
-- Être capable d'afficher tous les champs d'un produit selon son ID
 
 User story #10: en tant qu'admin, je peux modifier un admin/mod
 - Être capable de modifier les champs modifiables d'un admin/mod
@@ -67,7 +65,7 @@ User story #13: en tant qu'admin, je peux supprimer un admin/mod/client
 - Vérifier que l'admin/mod/client n'est plus présent en BDD
 
 
-
-
+User story 20: en tant qu'admin/mod, je peux afficher le détail d'un produit
+- Être capable d'afficher tous les champs d'un produit selon son ID
 
 
