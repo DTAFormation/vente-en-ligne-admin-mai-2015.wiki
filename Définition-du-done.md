@@ -23,16 +23,8 @@ User story #4: en tant qu'admin/mod, je peux afficher le détail d'un admin/mod/
 User story #5: en tant qu'admin/mod, je peux afficher le détail d'un produit
 - Être capable d'afficher tous les champs d'un produit selon son ID
 
-User story #6: en tant qu'admin/mod, je peux rechercher un ou plusieurs produits
-- Pouvoir rechercher selon les critères suivants:
-Nom de produit
-Nom de l'article
-Prix
-Quantité
-Nom de catalogue
-- 0 résultat renvoyé en cas de mauvaise saisie
-- Afficher le résultat de la recherche (nom, ref, prix, qté)
-- Pouvoir accéder au détail d'un produit
+User story #6: en tant qu'admin/mod, je peux supprimer un client
+- Vérifier que le client n'est plus présent en BDD
 
 User story #7: en tant qu'admin/mod, je peux supprimer un produit
 - Vérifier que le produit n'est plus présent en BDD
@@ -60,8 +52,16 @@ Type (admin, client ou mod)
 - Afficher le résultat de la recherche (nom, prénom, email, login, type)
 - Pouvoir accéder au détail d'un admin/mod/client
 
-User story #12: en tant qu'admin/mod, je peux supprimer un client
-- Vérifier que le client n'est plus présent en BDD
+User story #12: en tant qu'admin/mod, je peux rechercher un ou plusieurs produits
+- Pouvoir rechercher selon les critères suivants:
+Nom de produit
+Nom de l'article
+Prix
+Quantité
+Nom de catalogue
+- 0 résultat renvoyé en cas de mauvaise saisie
+- Afficher le résultat de la recherche (nom, ref, prix, qté)
+- Pouvoir accéder au détail d'un produit
 
 User story #13: en tant qu'admin, je peux supprimer un admin/mod/client
 - Vérifier que l'admin/mod/client n'est plus présent en BDD
