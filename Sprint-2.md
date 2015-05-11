@@ -10,7 +10,7 @@
      * Afficher le résultat de la recherche (nom, prénom, email, login, type)
       * Pouvoir accéder au détail d'un admin/mod/client
 
-* Nouvellement embarquées pour le Sprint 2 :
+* Embarquées pour le Sprint 2 :
 
  * User story 220: en tant qu'admin/mod, je peux modifier un client
    * Être capable de modifier les champs modifiables d'un client
